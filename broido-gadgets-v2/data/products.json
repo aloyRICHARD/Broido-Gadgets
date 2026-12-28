@@ -1,0 +1,1405 @@
+[
+ {
+  "slug": "apple-iphone-xr",
+  "name": "Apple iPhone XR",
+  "brand": "Apple",
+  "year": 2018,
+  "price": 600000,
+  "colors": [
+   "Black",
+   "White",
+   "Blue",
+   "Yellow",
+   "Coral",
+   "(PRODUCT)RED"
+  ],
+  "storage": [
+   "64GB",
+   "128GB",
+   "256GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/apple-iphone-xr-1.webp",
+   "/phones/apple-iphone-xr-2.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "apple-iphone-xs-max",
+  "name": "Apple iPhone XS Max",
+  "brand": "Apple",
+  "year": 2018,
+  "price": 800000,
+  "colors": [
+   "Space Gray",
+   "Silver",
+   "Gold"
+  ],
+  "storage": [
+   "64GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/apple-iphone-xs-max-1.webp",
+   "/phones/apple-iphone-xs-max-2.webp",
+   "/phones/apple-iphone-xs-max-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "apple-iphone-11",
+  "name": "Apple iPhone 11",
+  "brand": "Apple",
+  "year": 2019,
+  "price": 850000,
+  "colors": [
+   "Black",
+   "White",
+   "Green",
+   "Yellow",
+   "Purple",
+   "(PRODUCT)RED"
+  ],
+  "storage": [
+   "64GB",
+   "128GB",
+   "256GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/apple-iphone-11-1.webp",
+   "/phones/apple-iphone-11-2.webp",
+   "/phones/apple-iphone-11-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "apple-iphone-11-pro-max",
+  "name": "Apple iPhone 11 Pro Max",
+  "brand": "Apple",
+  "year": 2019,
+  "price": 1200000,
+  "colors": [
+   "Space Gray",
+   "Silver",
+   "Gold",
+   "Midnight Green"
+  ],
+  "storage": [
+   "64GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/apple-iphone-11-pro-max-1.webp",
+   "/phones/apple-iphone-11-pro-max-2.webp",
+   "/phones/apple-iphone-11-pro-max-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "apple-iphone-12",
+  "name": "Apple iPhone 12",
+  "brand": "Apple",
+  "year": 2020,
+  "price": 950000,
+  "colors": [
+   "Black",
+   "White",
+   "Blue",
+   "Green",
+   "Purple",
+   "(PRODUCT)RED"
+  ],
+  "storage": [
+   "64GB",
+   "128GB",
+   "256GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/apple-iphone-12-1.webp",
+   "/phones/apple-iphone-12-2.webp",
+   "/phones/apple-iphone-12-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "apple-iphone-12-pro",
+  "name": "Apple iPhone 12 Pro",
+  "brand": "Apple",
+  "year": 2020,
+  "price": 1250000,
+  "colors": [
+   "Graphite",
+   "Silver",
+   "Gold",
+   "Pacific Blue"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/apple-iphone-12-pro-1.webp",
+   "/phones/apple-iphone-12-pro-3.webp",
+   "/phones/apple-iphone-12-pro-2.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "apple-iphone-12-pro-max",
+  "name": "Apple iPhone 12 Pro Max",
+  "brand": "Apple",
+  "year": 2020,
+  "price": 1450000,
+  "colors": [
+   "Graphite",
+   "Silver",
+   "Gold",
+   "Pacific Blue"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/apple-iphone-12-pro-max-2.webp",
+   "/phones/apple-iphone-12-pro-max-3.webp",
+   "/phones/apple-iphone-12-pro-max-1.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "apple-iphone-13",
+  "name": "Apple iPhone 13",
+  "brand": "Apple",
+  "year": 2021,
+  "price": 1280000,
+  "colors": [
+   "Midnight",
+   "Starlight",
+   "Blue",
+   "Pink",
+   "Green",
+   "(PRODUCT)RED"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/apple-iphone-13-1.webp",
+   "/phones/apple-iphone-13-2.webp",
+   "/phones/apple-iphone-13-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "apple-iphone-13-pro",
+  "name": "Apple iPhone 13 Pro",
+  "brand": "Apple",
+  "year": 2021,
+  "price": 1650000,
+  "colors": [
+   "Graphite",
+   "Silver",
+   "Gold",
+   "Sierra Blue",
+   "Alpine Green"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/apple-iphone-13-pro-1.webp",
+   "/phones/apple-iphone-13-pro-2.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "apple-iphone-13-pro-max",
+  "name": "Apple iPhone 13 Pro Max",
+  "brand": "Apple",
+  "year": 2021,
+  "price": 1950000,
+  "colors": [
+   "Graphite",
+   "Silver",
+   "Gold",
+   "Sierra Blue",
+   "Alpine Green"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/apple-iphone-13-pro-max-2.webp",
+   "/phones/apple-iphone-13-pro-max-1.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "apple-iphone-14",
+  "name": "Apple iPhone 14",
+  "brand": "Apple",
+  "year": 2022,
+  "price": 1550000,
+  "colors": [
+   "Midnight",
+   "Starlight",
+   "Blue",
+   "Purple",
+   "Yellow",
+   "(PRODUCT)RED"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "UK Used / Brand New",
+  "images": [
+   "/phones/apple-iphone-14-1.webp",
+   "/phones/apple-iphone-14-2.webp",
+   "/phones/apple-iphone-14-3.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "apple-iphone-14-pro",
+  "name": "Apple iPhone 14 Pro",
+  "brand": "Apple",
+  "year": 2022,
+  "price": 2000000,
+  "colors": [
+   "Space Black",
+   "Silver",
+   "Gold",
+   "Deep Purple"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "UK Used / Brand New",
+  "images": [
+   "/phones/apple-iphone-14-pro-2.webp",
+   "/phones/apple-iphone-14-pro-3.webp",
+   "/phones/apple-iphone-14-pro-1.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "apple-iphone-14-pro-max",
+  "name": "Apple iPhone 14 Pro Max",
+  "brand": "Apple",
+  "year": 2022,
+  "price": 2350000,
+  "colors": [
+   "Space Black",
+   "Silver",
+   "Gold",
+   "Deep Purple"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "UK Used / Brand New",
+  "images": [
+   "/phones/apple-iphone-14-pro-max-2.webp",
+   "/phones/apple-iphone-14-pro-max-3.webp",
+   "/phones/apple-iphone-14-pro-max-1.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "apple-iphone-15",
+  "name": "Apple iPhone 15",
+  "brand": "Apple",
+  "year": 2023,
+  "price": 2000000,
+  "colors": [
+   "Black",
+   "Blue",
+   "Green",
+   "Yellow",
+   "Pink"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "Brand New / UK Used",
+  "images": [
+   "/phones/apple-iphone-15-1.webp",
+   "/phones/apple-iphone-15-2.webp",
+   "/phones/apple-iphone-15-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "apple-iphone-15-pro",
+  "name": "Apple iPhone 15 Pro",
+  "brand": "Apple",
+  "year": 2023,
+  "price": 2600000,
+  "colors": [
+   "Black Titanium",
+   "White Titanium",
+   "Blue Titanium",
+   "Natural Titanium"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "Brand New / UK Used",
+  "images": [
+   "/phones/apple-iphone-15-pro-1.webp",
+   "/phones/apple-iphone-15-pro-2.webp",
+   "/phones/apple-iphone-15-pro-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "apple-iphone-15-pro-max",
+  "name": "Apple iPhone 15 Pro Max",
+  "brand": "Apple",
+  "year": 2023,
+  "price": 3000000,
+  "colors": [
+   "Black Titanium",
+   "White Titanium",
+   "Blue Titanium",
+   "Natural Titanium"
+  ],
+  "storage": [
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "Brand New / UK Used",
+  "images": [
+   "/phones/apple-iphone-15-pro-max-1.webp",
+   "/phones/apple-iphone-15-pro-max-2.webp",
+   "/phones/apple-iphone-15-pro-max-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "apple-iphone-16",
+  "name": "Apple iPhone 16",
+  "brand": "Apple",
+  "year": 2024,
+  "price": 2950000,
+  "colors": [
+   "Black",
+   "White",
+   "Pink",
+   "Teal",
+   "Ultramarine"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/apple-iphone-16-1.webp",
+   "/phones/apple-iphone-16-2.webp",
+   "/phones/apple-iphone-16-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "apple-iphone-16-pro",
+  "name": "Apple iPhone 16 Pro",
+  "brand": "Apple",
+  "year": 2024,
+  "price": 3550000,
+  "colors": [
+   "Black Titanium",
+   "White Titanium",
+   "Natural Titanium",
+   "Desert Titanium"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/apple-iphone-16-pro-1.webp",
+   "/phones/apple-iphone-16-pro-2.webp",
+   "/phones/apple-iphone-16-pro-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "apple-iphone-16-pro-max",
+  "name": "Apple iPhone 16 Pro Max",
+  "brand": "Apple",
+  "year": 2024,
+  "price": 4050000,
+  "colors": [
+   "Black Titanium",
+   "White Titanium",
+   "Natural Titanium",
+   "Desert Titanium"
+  ],
+  "storage": [
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/apple-iphone-16-pro-max-1.webp",
+   "/phones/apple-iphone-16-pro-max-2.webp",
+   "/phones/apple-iphone-16-pro-max-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "apple-iphone-17-pro-max",
+  "name": "Apple iPhone 17 Pro Max",
+  "brand": "Apple",
+  "year": 2025,
+  "price": 6050000,
+  "colors": [
+   "Black Titanium",
+   "White Titanium",
+   "Natural Titanium",
+   "Copper/Orange Titanium"
+  ],
+  "storage": [
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/apple-iphone-17-pro-max-1.webp",
+   "/phones/apple-iphone-17-pro-max-2.webp",
+   "/phones/apple-iphone-17-pro-max-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "samsung-galaxy-s20-ultra",
+  "name": "Samsung Galaxy S20 Ultra",
+  "brand": "Samsung",
+  "year": 2020,
+  "price": 950000,
+  "colors": [
+   "Cosmic Gray",
+   "Cosmic Black"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/samsung-galaxy-s20-ultra-1.webp",
+   "/phones/samsung-galaxy-s20-ultra-2.webp",
+   "/phones/samsung-galaxy-s20-ultra-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "samsung-galaxy-s21",
+  "name": "Samsung Galaxy S21",
+  "brand": "Samsung",
+  "year": 2021,
+  "price": 850000,
+  "colors": [
+   "Phantom Gray",
+   "Phantom White",
+   "Phantom Violet",
+   "Phantom Pink"
+  ],
+  "storage": [
+   "128GB",
+   "256GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/samsung-galaxy-s21-1.webp",
+   "/phones/samsung-galaxy-s21-2.webp",
+   "/phones/samsung-galaxy-s21-3.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-s21-ultra",
+  "name": "Samsung Galaxy S21 Ultra",
+  "brand": "Samsung",
+  "year": 2021,
+  "price": 1150000,
+  "colors": [
+   "Phantom Black",
+   "Phantom Silver"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/samsung-galaxy-s21-ultra-1.webp",
+   "/phones/samsung-galaxy-s21-ultra-2.webp",
+   "/phones/samsung-galaxy-s21-ultra-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "samsung-galaxy-s22",
+  "name": "Samsung Galaxy S22",
+  "brand": "Samsung",
+  "year": 2022,
+  "price": 1150000,
+  "colors": [
+   "Phantom Black",
+   "White",
+   "Pink Gold",
+   "Green",
+   "Bora Purple"
+  ],
+  "storage": [
+   "128GB",
+   "256GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/samsung-galaxy-s22-1.webp",
+   "/phones/samsung-galaxy-s22-3.webp",
+   "/phones/samsung-galaxy-s22-2.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-s22-ultra",
+  "name": "Samsung Galaxy S22 Ultra",
+  "brand": "Samsung",
+  "year": 2022,
+  "price": 1550000,
+  "colors": [
+   "Phantom Black",
+   "White",
+   "Burgundy",
+   "Green"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/samsung-galaxy-s22-ultra-1.webp",
+   "/phones/samsung-galaxy-s22-ultra-3.webp",
+   "/phones/samsung-galaxy-s22-ultra-2.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-s23",
+  "name": "Samsung Galaxy S23",
+  "brand": "Samsung",
+  "year": 2023,
+  "price": 1300000,
+  "colors": [
+   "Phantom Black",
+   "Cream",
+   "Green",
+   "Lavender"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "UK Used / Brand New",
+  "images": [
+   "/phones/samsung-galaxy-s23-1.webp",
+   "/phones/samsung-galaxy-s23-2.webp",
+   "/phones/samsung-galaxy-s23-3.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-s23-ultra",
+  "name": "Samsung Galaxy S23 Ultra",
+  "brand": "Samsung",
+  "year": 2023,
+  "price": 2000000,
+  "colors": [
+   "Phantom Black",
+   "Cream",
+   "Green",
+   "Lavender"
+  ],
+  "storage": [
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "UK Used / Brand New",
+  "images": [
+   "/phones/samsung-galaxy-s23-ultra-1.webp",
+   "/phones/samsung-galaxy-s23-ultra-3.webp",
+   "/phones/samsung-galaxy-s23-ultra-2.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-s24",
+  "name": "Samsung Galaxy S24",
+  "brand": "Samsung",
+  "year": 2024,
+  "price": 1810000,
+  "colors": [
+   "Onyx Black",
+   "Marble Gray",
+   "Cobalt Violet",
+   "Amber Yellow"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "Brand New / UK Used",
+  "images": [
+   "/phones/samsung-galaxy-s24-1.webp",
+   "/phones/samsung-galaxy-s24-2.webp",
+   "/phones/samsung-galaxy-s24-3.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-s24-ultra",
+  "name": "Samsung Galaxy S24 Ultra",
+  "brand": "Samsung",
+  "year": 2024,
+  "price": 2630000,
+  "colors": [
+   "Titanium Black",
+   "Titanium Gray",
+   "Titanium Violet",
+   "Titanium Yellow"
+  ],
+  "storage": [
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "Brand New / UK Used",
+  "images": [
+   "/phones/samsung-galaxy-s24-ultra-1.webp",
+   "/phones/samsung-galaxy-s24-ultra-3.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-s25",
+  "name": "Samsung Galaxy S25",
+  "brand": "Samsung",
+  "year": 2025,
+  "price": 2090000,
+  "colors": [
+   "Navy",
+   "Iceblue",
+   "Mint",
+   "Silver Shadow"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/samsung-galaxy-s25-1.webp",
+   "/phones/samsung-galaxy-s25-2.webp",
+   "/phones/samsung-galaxy-s25-3.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-s25-ultra",
+  "name": "Samsung Galaxy S25 Ultra",
+  "brand": "Samsung",
+  "year": 2025,
+  "price": 3200000,
+  "colors": [
+   "Titanium Silverblue",
+   "Titanium Black",
+   "Titanium Whitesilver",
+   "Titanium Gray"
+  ],
+  "storage": [
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/samsung-galaxy-s25-ultra-2.webp",
+   "/phones/samsung-galaxy-s25-ultra-3.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-a05",
+  "name": "Samsung Galaxy A05",
+  "brand": "Samsung",
+  "year": 2023,
+  "price": 350000,
+  "colors": [
+   "Black",
+   "Silver",
+   "Light Green"
+  ],
+  "storage": [
+   "64GB",
+   "128GB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/samsung-galaxy-a05-1.webp",
+   "/phones/samsung-galaxy-a05-2.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "samsung-galaxy-a05s",
+  "name": "Samsung Galaxy A05s",
+  "brand": "Samsung",
+  "year": 2023,
+  "price": 420000,
+  "colors": [
+   "Black",
+   "Silver",
+   "Light Green",
+   "Violet"
+  ],
+  "storage": [
+   "64GB",
+   "128GB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/samsung-galaxy-a05s-1.webp",
+   "/phones/samsung-galaxy-a05s-2.webp",
+   "/phones/samsung-galaxy-a05s-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "samsung-galaxy-a06",
+  "name": "Samsung Galaxy A06",
+  "brand": "Samsung",
+  "year": 2024,
+  "price": 450000,
+  "colors": [
+   "Blue Black",
+   "Gold",
+   "Light Blue"
+  ],
+  "storage": [
+   "64GB",
+   "128GB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/samsung-galaxy-a06-1.webp",
+   "/phones/samsung-galaxy-a06-2.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "samsung-galaxy-a14",
+  "name": "Samsung Galaxy A14",
+  "brand": "Samsung",
+  "year": 2023,
+  "price": 450000,
+  "colors": [
+   "Black",
+   "Light Green",
+   "Silver",
+   "Dark Red"
+  ],
+  "storage": [
+   "64GB",
+   "128GB"
+  ],
+  "condition": "UK Used / Brand New",
+  "images": [
+   "/phones/samsung-galaxy-a14-2.webp",
+   "/phones/samsung-galaxy-a14-3.webp",
+   "/phones/samsung-galaxy-a14-1.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-a15",
+  "name": "Samsung Galaxy A15",
+  "brand": "Samsung",
+  "year": 2023,
+  "price": 550000,
+  "colors": [
+   "Brave Black",
+   "Optimistic Blue",
+   "Magical Blue",
+   "Personality Yellow"
+  ],
+  "storage": [
+   "128GB",
+   "256GB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/samsung-galaxy-a15-1.webp",
+   "/phones/samsung-galaxy-a15-3.webp",
+   "/phones/samsung-galaxy-a15-2.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-a16",
+  "name": "Samsung Galaxy A16",
+  "brand": "Samsung",
+  "year": 2024,
+  "price": 610000,
+  "colors": [
+   "Blue Black",
+   "Light Gray",
+   "Gold",
+   "Light Green"
+  ],
+  "storage": [
+   "128GB",
+   "256GB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/samsung-galaxy-a16-1.webp",
+   "/phones/samsung-galaxy-a16-2.webp",
+   "/phones/samsung-galaxy-a16-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "samsung-galaxy-a25",
+  "name": "Samsung Galaxy A25",
+  "brand": "Samsung",
+  "year": 2023,
+  "price": 900000,
+  "colors": [
+   "Brave Black",
+   "Personality Yellow",
+   "Fantasy Blue",
+   "Optimistic Blue"
+  ],
+  "storage": [
+   "128GB",
+   "256GB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/samsung-galaxy-a25-1.webp",
+   "/phones/samsung-galaxy-a25-2.webp",
+   "/phones/samsung-galaxy-a25-3.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-a35",
+  "name": "Samsung Galaxy A35",
+  "brand": "Samsung",
+  "year": 2024,
+  "price": 950000,
+  "colors": [
+   "Awesome Iceblue",
+   "Awesome Lilac",
+   "Awesome Lemon",
+   "Awesome Navy"
+  ],
+  "storage": [
+   "128GB",
+   "256GB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/samsung-galaxy-a35-2.webp",
+   "/phones/samsung-galaxy-a35-3.webp",
+   "/phones/samsung-galaxy-a35-1.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-a54",
+  "name": "Samsung Galaxy A54",
+  "brand": "Samsung",
+  "year": 2023,
+  "price": 950000,
+  "colors": [
+   "Awesome Lime",
+   "Awesome Graphite",
+   "Awesome Violet",
+   "Awesome White"
+  ],
+  "storage": [
+   "128GB",
+   "256GB"
+  ],
+  "condition": "Brand New / UK Used",
+  "images": [
+   "/phones/samsung-galaxy-a54-3.webp",
+   "/phones/samsung-galaxy-a54-1.webp",
+   "/phones/samsung-galaxy-a54-2.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-a55",
+  "name": "Samsung Galaxy A55",
+  "brand": "Samsung",
+  "year": 2024,
+  "price": 1030000,
+  "colors": [
+   "Awesome Iceblue",
+   "Awesome Lilac",
+   "Awesome Lemon",
+   "Awesome Navy"
+  ],
+  "storage": [
+   "128GB",
+   "256GB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/samsung-galaxy-a55-2.webp",
+   "/phones/samsung-galaxy-a55-3.webp",
+   "/phones/samsung-galaxy-a55-1.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-a56",
+  "name": "Samsung Galaxy A56",
+  "brand": "Samsung",
+  "year": 2025,
+  "price": 1450000,
+  "colors": [
+   "Awesome Pink",
+   "Awesome Olive",
+   "Awesome Graphite",
+   "Awesome Lightgray"
+  ],
+  "storage": [
+   "128GB",
+   "256GB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/samsung-galaxy-a56-1.webp",
+   "/phones/samsung-galaxy-a56-2.webp",
+   "/phones/samsung-galaxy-a56-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "samsung-galaxy-note-20-ultra",
+  "name": "Samsung Galaxy Note 20 Ultra",
+  "brand": "Samsung",
+  "year": 2020,
+  "price": 1100000,
+  "colors": [
+   "Mystic Bronze",
+   "Mystic Black",
+   "Mystic White"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/samsung-galaxy-note-20-ultra-1.webp",
+   "/phones/samsung-galaxy-note-20-ultra-2.webp",
+   "/phones/samsung-galaxy-note-20-ultra-3.webp"
+  ],
+  "sharedPhotos": false
+ },
+ {
+  "slug": "samsung-galaxy-z-flip5",
+  "name": "Samsung Galaxy Z Flip5",
+  "brand": "Samsung",
+  "year": 2023,
+  "price": 1850000,
+  "colors": [
+   "Mint",
+   "Graphite",
+   "Cream",
+   "Lavender"
+  ],
+  "storage": [
+   "256GB",
+   "512GB"
+  ],
+  "condition": "UK Used / Brand New",
+  "images": [
+   "/phones/samsung-galaxy-z-flip5-1.webp",
+   "/phones/samsung-galaxy-z-flip5-2.webp",
+   "/phones/samsung-galaxy-z-flip5-3.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-z-fold5",
+  "name": "Samsung Galaxy Z Fold5",
+  "brand": "Samsung",
+  "year": 2023,
+  "price": 2350000,
+  "colors": [
+   "Icy Blue",
+   "Phantom Black",
+   "Cream"
+  ],
+  "storage": [
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "UK Used / Brand New",
+  "images": [
+   "/phones/samsung-galaxy-z-fold5-1.webp",
+   "/phones/samsung-galaxy-z-fold5-2.webp",
+   "/phones/samsung-galaxy-z-fold5-3.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "samsung-galaxy-z-fold6",
+  "name": "Samsung Galaxy Z Fold6",
+  "brand": "Samsung",
+  "year": 2024,
+  "price": 3030000,
+  "colors": [
+   "Silver Shadow",
+   "Pink",
+   "Navy"
+  ],
+  "storage": [
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "Brand New / UK Used",
+  "images": [
+   "/phones/samsung-galaxy-z-fold6-1.webp",
+   "/phones/samsung-galaxy-z-fold6-2.webp",
+   "/phones/samsung-galaxy-z-fold6-3.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "google-pixel-6",
+  "name": "Google Pixel 6",
+  "brand": "Google",
+  "year": 2021,
+  "price": 760000,
+  "colors": [
+   "Stormy Black",
+   "Kinda Coral",
+   "Sorta Seafoam"
+  ],
+  "storage": [
+   "128GB",
+   "256GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/google-pixel-6-2.webp",
+   "/phones/google-pixel-6-3.webp",
+   "/phones/google-pixel-6-1.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "google-pixel-6a",
+  "name": "Google Pixel 6a",
+  "brand": "Google",
+  "year": 2022,
+  "price": 730000,
+  "colors": [
+   "Chalk",
+   "Charcoal",
+   "Sage"
+  ],
+  "storage": [
+   "128GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/google-pixel-6a-3.webp",
+   "/phones/google-pixel-6a-2.webp",
+   "/phones/google-pixel-6a-1.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "google-pixel-6-pro",
+  "name": "Google Pixel 6 Pro",
+  "brand": "Google",
+  "year": 2021,
+  "price": 950000,
+  "colors": [
+   "Stormy Black",
+   "Cloudy White",
+   "Sorta Sunny"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/google-pixel-6-pro-2.webp",
+   "/phones/google-pixel-6-pro-1.webp",
+   "/phones/google-pixel-6-pro-3.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "google-pixel-7",
+  "name": "Google Pixel 7",
+  "brand": "Google",
+  "year": 2022,
+  "price": 1050000,
+  "colors": [
+   "Obsidian",
+   "Snow",
+   "Lemongrass"
+  ],
+  "storage": [
+   "128GB",
+   "256GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/google-pixel-7-2.webp",
+   "/phones/google-pixel-7-1.webp",
+   "/phones/google-pixel-7-3.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "google-pixel-7a",
+  "name": "Google Pixel 7a",
+  "brand": "Google",
+  "year": 2023,
+  "price": 850000,
+  "colors": [
+   "Charcoal",
+   "Snow",
+   "Sea",
+   "Coral"
+  ],
+  "storage": [
+   "128GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/google-pixel-7a-1.webp",
+   "/phones/google-pixel-7a-3.webp",
+   "/phones/google-pixel-7a-2.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "google-pixel-7-pro",
+  "name": "Google Pixel 7 Pro",
+  "brand": "Google",
+  "year": 2022,
+  "price": 1385000,
+  "colors": [
+   "Obsidian",
+   "Snow",
+   "Hazel"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB"
+  ],
+  "condition": "UK Used / Refurbished",
+  "images": [
+   "/phones/google-pixel-7-pro-1.webp",
+   "/phones/google-pixel-7-pro-2.webp",
+   "/phones/google-pixel-7-pro-3.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "google-pixel-8",
+  "name": "Google Pixel 8",
+  "brand": "Google",
+  "year": 2023,
+  "price": 1200000,
+  "colors": [
+   "Obsidian",
+   "Hazel",
+   "Rose",
+   "Mint"
+  ],
+  "storage": [
+   "128GB",
+   "256GB"
+  ],
+  "condition": "Brand New / UK Used",
+  "images": [
+   "/phones/google-pixel-8-2.webp",
+   "/phones/google-pixel-8-3.webp",
+   "/phones/google-pixel-8-1.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "google-pixel-8a",
+  "name": "Google Pixel 8a",
+  "brand": "Google",
+  "year": 2024,
+  "price": 1100000,
+  "colors": [
+   "Obsidian",
+   "Porcelain",
+   "Bay",
+   "Aloe"
+  ],
+  "storage": [
+   "128GB",
+   "256GB"
+  ],
+  "condition": "Brand New / UK Used",
+  "images": [
+   "/phones/google-pixel-8a-1.webp",
+   "/phones/google-pixel-8a-3.webp",
+   "/phones/google-pixel-8a-2.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "google-pixel-8-pro",
+  "name": "Google Pixel 8 Pro",
+  "brand": "Google",
+  "year": 2023,
+  "price": 1450000,
+  "colors": [
+   "Obsidian",
+   "Porcelain",
+   "Bay"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "Brand New / UK Used",
+  "images": [
+   "/phones/google-pixel-8-pro-2.webp",
+   "/phones/google-pixel-8-pro-1.webp",
+   "/phones/google-pixel-8-pro-3.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "google-pixel-9",
+  "name": "Google Pixel 9",
+  "brand": "Google",
+  "year": 2024,
+  "price": 1850000,
+  "colors": [
+   "Obsidian",
+   "Porcelain",
+   "Wintergreen",
+   "Peony"
+  ],
+  "storage": [
+   "128GB",
+   "256GB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/google-pixel-9-2.webp",
+   "/phones/google-pixel-9-3.webp",
+   "/phones/google-pixel-9-1.webp"
+  ],
+  "sharedPhotos": true
+ },
+ {
+  "slug": "google-pixel-9-pro-xl",
+  "name": "Google Pixel 9 Pro XL",
+  "brand": "Google",
+  "year": 2024,
+  "price": 2600000,
+  "colors": [
+   "Obsidian",
+   "Porcelain",
+   "Hazel",
+   "Rose Quartz"
+  ],
+  "storage": [
+   "128GB",
+   "256GB",
+   "512GB",
+   "1TB"
+  ],
+  "condition": "Brand New",
+  "images": [
+   "/phones/google-pixel-9-pro-xl-2.webp",
+   "/phones/google-pixel-9-pro-xl-1.webp",
+   "/phones/google-pixel-9-pro-xl-3.webp"
+  ],
+  "sharedPhotos": true
+ }
+]

@@ -1,0 +1,9 @@
+@import "tailwindcss";
+:root { color-scheme:light; --page:#e6f8ff; --card:#fff; --ink:#0b2a3d; --head:#0b2a3d; --strong:#104e6f; --accent:#a9e4f7; --on-accent:#0b2a3d; --ring:#1e7ea0; }
+:root[data-theme="dark"] { color-scheme:dark; --page:#24103d; --card:#4b1e7a; --ink:#f3e8ff; --head:#4b1e7a; --strong:#7038a5; --accent:#d6b6f5; --on-accent:#24103d; --ring:#a56de2; }
+@media (prefers-color-scheme:dark) { :root:not([data-theme="light"]) { color-scheme:dark; --page:#24103d; --card:#4b1e7a; --ink:#f3e8ff; --head:#4b1e7a; --strong:#7038a5; --accent:#d6b6f5; --on-accent:#24103d; --ring:#a56de2; } }
+@theme inline { --color-page:var(--page); --color-card:var(--card); --color-ink:var(--ink); --color-head:var(--head); --color-strong:var(--strong); --color-accent:var(--accent); --color-on-accent:var(--on-accent); --color-ring:var(--ring); --color-go:#0b7a43; --font-sans:var(--font-brico),system-ui,sans-serif; }
+body { background:var(--page); color:var(--ink); }
+select, input { color:var(--ink); }
+:focus-visible { outline:3px solid var(--ring); outline-offset:2px; }
+::view-transition-old(root), ::view-transition-new(root) { animation:none; mix-blend-mode:normal; }
